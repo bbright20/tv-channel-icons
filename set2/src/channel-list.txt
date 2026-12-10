@@ -1,0 +1,60 @@
+1 - Adult Swim: Late-night adult cartoons and absurd comedy (Robot Chicken, Aqua Teen Hunger Force, Metalocalypse, The Venture Bros., Eric Andre).
+2 - Toonami: Classic and current action anime (Dragon Ball, Naruto Shippuden, One Piece, Bleach, My Hero Academia, Pokemon).
+3 - Tom Hardy Movies: Tom Hardy films around the clock (Lawless, Legend, Dunkirk).
+4 - Family Guy: Nonstop Family Guy episodes.
+5 - Bob's Burgers: Nonstop Bob's Burgers episodes.
+6 - The Simpsons: Nonstop Simpsons episodes.
+7 - Yule Log: Cozy Christmas lofi music and a crackling holiday fireplace mood, 24/7.
+8 - Rick and Morty: Rick and Morty plus Rick and Morty: The Anime.
+9 - American Dad: Nonstop American Dad! episodes.
+10 - Horror Night: Horror and supernatural series (The Crow: Stairway to Heaven, Lovecraft Country, Into the Dark, Being Human, Beyond Belief).
+11 - Docuseries: True-story and eye-opening documentary series (Penn & Teller: Bullshit!, Dark Side of Reality TV, Derren Brown, Absurd Planet).
+12 - Westerns: Modern and classic Western drama (Landman, Walker, Walker Independence, Frontier, Zorro).
+13 - Sci-Fi Channel: Science-fiction and genre series (Altered Carbon, Earth Abides, Willow, The Messengers).
+14 - Crime Scene: Detective and true-crime drama (Luther, Dublin Murders, Dr. Death, Professor T).
+15 - Adult Animation: Grown-up cartoons (South Park, Archer, Beavis and Butt-Head, Love Death & Robots, Disenchantment, Exploding Kittens).
+16 - Saturday Morning Cartoons: Kid-friendly cartoon block (Animaniacs, Courage the Cowardly Dog, Trollhunters, Transformers, The Owl House, Star Wars Resistance).
+17 - Sitcom Central: Live-action sitcoms (Friends, Brooklyn Nine-Nine, It's Always Sunny in Philadelphia, Animal Control, Jeeves and Wooster).
+18 - War Room: War and wartime drama series (World on Fire, X Company, The New Look, Troy: Fall of a City).
+19 - Fantasy Realm: Swords, magic and myth series (The Rings of Power, Ragnarok, A Discovery of Witches, Carnivale, Wu Assassins).
+20 - Reality Rewind: Reality and competition TV (Vanderpump Rules, The Voice, BattleBots, The Challenge: All Stars).
+21 - Mystery Theater: Spy thrillers and twisty mysteries (Tinker Tailor Soldier Spy, 1899, The Fear Index, The Wilds).
+22 - Family Night: Wholesome family shows old and new (Little House on the Prairie, Leave It to Beaver, Home Improvement, Just Add Magic, The Hardy Boys).
+30 - Isekai & Fantasy Quest: Anime about heroes in other worlds and dungeon adventures (Delicious in Dungeon, The Eminence in Shadow, No Game No Life, Sword Art Online).
+31 - Shonen Battle Arena: High-energy fighting anime (One-Punch Man, Megalobox, Tokyo Revengers, Wind Breaker, Boruto, Assassination Classroom).
+32 - Anime After Dark: Dark, mature anime (Death Note, Berserk, Claymore, Castlevania, Dorohedoro, Ergo Proxy, Elfen Lied).
+33 - Sci-Fi & Cyberpunk Anime: Robots, cyborgs and space anime (Ghost in the Shell: SAC, The Big O, Space Dandy, Eureka Seven, Pluto).
+34 - Anime Comedy, Romance & Slice of Life: Gentle, funny and heartfelt anime (Violet Evergarden, Saiki K., Kino's Journey, FLCL, Great Pretender).
+40 - Action Hour: Explosive action movies (Sisu: Road to Revenge, Ice Road: Vengeance, Brick Mansions).
+41 - Comedy Club: Comedy movies (Mike and Dave Need Wedding Dates, Four Weddings and a Funeral, Movie 43).
+42 - Fright Flicks: Horror and survival movies (Cuckoo, The Well, The Tournament, Island Escape).
+43 - Sci-Fi Cinema: Science-fiction movies (Contact, X-Men, Strange Days).
+44 - Edge of Your Seat: Thrillers and heist movies (Die Hard, The Mule, Den of Thieves 2: Pantera).
+45 - Crime Wave: Crime and cop movies (The Ritual Killer, Force of Nature, Boost).
+46 - Date Night: Romantic comedies and teen classics (The Lovebirds, Mean Girls, Sixteen Candles).
+47 - Family Matinee: Live-action family movies (Peter Pan, Hocus Pocus 2, Wonder).
+48 - Animation Station: Animated movies for all ages (The Peanuts Movie, Pooh's Heffalump Halloween Movie, The Soccer Football Movie).
+49 - Epic Adventure: Big-scale adventure and sci-fi epics (Superman, Starship Troopers, The Wandering Earth).
+50 - Frontier & Front Line: War and historical movies (The Hurt Locker, The Duellists, The Last Son).
+51 - Based on a True Story: Movies drawn from real events (12 Strong, Most Wanted, Les Miserables).
+52 - Documentary Cinema: Feature-length documentaries (Dinosaur 13, Belushi, Vice Is Broke).
+53 - Center Stage: Musicals and classic Disney films (Snow White and the Seven Dwarfs, Fun and Fancy Free, Nimrods).
+54 - B-Movie Drive-In: Cheesy creature features and cult schlock (Ice Sharks, Christmas Icetastrophe, 5th Passenger).
+55 - Retro Blockbusters: Big 80s and 90s hits (Titanic, Sleepless in Seattle).
+60 - Samuel L. Jackson: Samuel L. Jackson films (Pulp Fiction, The Marvels, The Kill Room).
+61 - Tom Hanks: Tom Hanks films (the Toy Story movies and more).
+62 - Keanu Reeves: Keanu Reeves films (Johnny Mnemonic, Sonic the Hedgehog 3, Good Fortune).
+63 - Bruce Willis: Bruce Willis films (The Fifth Element, Die Hard 2, Sin City).
+64 - Nicolas Cage: Nicolas Cage films (National Treasure: Book of Secrets, Ghost Rider, Arcadian).
+65 - Liam Neeson: Liam Neeson films (Non-Stop, The Prophet, The Fix).
+66 - Jason Statham: Jason Statham films (Transporter 2, Meg 2, Mechanic: Resurrection, Operation Fortune).
+67 - Action Legends: Classic action-star and martial arts movies (Rocky V, The Perfect Weapon, Kung Fu Panda 2).
+68 - Nicole Kidman: Nicole Kidman films (Bombshell, Secret in Their Eyes, How to Talk to Girls at Parties).
+69 - Scarlett Johansson: Scarlett Johansson films (Black Widow, Captain America: Civil War, Sing 2, Asteroid City).
+70 - Charlize Theron: Charlize Theron films (The Addams Family, The School for Good and Evil, Gringo).
+71 - Leading Ladies: Movies led by strong female stars (Birds of Prey, Once Upon a Time in Hollywood, Suburbicon).
+80 - Disney Live Action: Disney live-action movies (The Santa Clause 2, Noelle, Pete's Dragon, Snow White).
+81 - Disney Animated: Disney and Pixar animation (Coco, A Bug's Life, Wish, Strange World).
+82 - Marvel: Marvel movies (Avengers: Endgame, Doctor Strange, Fantastic Four).
+83 - Marvel TV: Marvel cartoons (X-Men: The Animated Series, The Spectacular Spider-Man, Avengers Assemble, M.O.D.O.K.).
+84 - Marvel Cinematic Universe: Marvel live-action series (Jessica Jones, Moon Knight, Ms. Marvel, The Punisher, Marvel Studios: Legends).
